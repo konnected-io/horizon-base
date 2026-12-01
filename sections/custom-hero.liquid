@@ -137,7 +137,7 @@
           -%}
           <article class="k-line-card k-reveal" {{ block.shopify_attributes }}>
             {%- if settings.seasonal_sale_enabled and has_proof -%}
-              <p class="k-line-card__sale">Fall sale · {{ settings.seasonal_sale_percent }}% off</p>
+              <p class="k-line-card__sale">End-of-year sale · {{ settings.seasonal_sale_percent }}% off</p>
             {%- endif -%}
             {%- if card.image != blank -%}
               {%- capture card_img -%}
@@ -225,7 +225,7 @@
       "id": "sale_heading_prefix",
       "label": "Sale heading prefix",
       "info": "The configured discount percentage and ‘off everything’ are appended automatically.",
-      "default": "This fall, make your home smarter —"
+      "default": "End the year smarter —"
     },
     {
       "type": "inline_richtext",
