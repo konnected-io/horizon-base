@@ -132,7 +132,7 @@
           "type": "text",
           "name": "t:names.heading",
           "settings": {
-            "text": "<h2>Smart Garage Solutions Built for Control4</h2>",
+            "text": "<h1>Smart Garage Solutions Built for Control4</h1>",
             "width": "100%",
             "max_width": "none",
             "alignment": "center",
