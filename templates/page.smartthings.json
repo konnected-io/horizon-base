@@ -701,7 +701,7 @@
               "type": "_product-list-text",
               "name": "t:names.collection_title",
               "settings": {
-                "text": "<h2>Everything you need in one app</h2>",
+                "text": "<h1>Everything you need in one app</h1>",
                 "width": "100%",
                 "max_width": "none",
                 "alignment": "center",
