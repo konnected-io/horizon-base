@@ -810,7 +810,7 @@
           "type": "text",
           "name": "t:names.heading",
           "settings": {
-            "text": "<h2>Going local has its perks</h2>",
+            "text": "<h1>Going local has its perks</h1>",
             "width": "100%",
             "max_width": "none",
             "alignment": "center",
