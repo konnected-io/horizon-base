@@ -531,6 +531,7 @@
                   "settings": {
                     "icon": "price_tag",
                     "image_upload": "shopify://shop_images/control4_747b01d2-29f9-44cb-835d-0e71f10bc420.png",
+                    "alt_text": "Control4 logo",
                     "width": 24,
                     "use_height": true,
                     "height": 56,
